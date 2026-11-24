@@ -1,0 +1,4 @@
+# Compiled binaries
+serial_mux
+serial_mux_client
+*.o

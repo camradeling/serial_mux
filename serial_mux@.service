@@ -1,0 +1,14 @@
+[Unit]
+Description=Serial Mux daemon (%i)
+After=network.target
+StartLimitIntervalSec=30
+StartLimitBurst=5
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/serial_mux_run.sh %i
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
